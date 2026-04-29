@@ -1,0 +1,136 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f1c40f, #8e44ad); 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    padding: 20px;
+}
+
+.login-card {
+    display: flex;
+    width: 100%;
+    max-width: 950px; 
+    min-height: 580px;
+    background: white;
+    border-radius: 40px; 
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+    flex-wrap: wrap;
+}
+
+.login-visual {
+    flex: 1 1 380px;
+    background: linear-gradient(rgba(45, 34, 110, 0.9), rgba(45, 34, 110, 0.9)), 
+                url('https://unsplash.com');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logo-top { font-size: 3rem; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.3)); }
+.brand h1 { font-size: 2.5rem; margin: 0; font-family: 'Georgia', serif; }
+.brand p { opacity: 0.8; font-size: 1.1rem; }
+
+.quote-box p { 
+    font-style: italic; 
+    font-size: 1.2rem; 
+    line-height: 1.7; 
+    font-family: 'Georgia', serif; 
+    border-left: 3px solid #f1c40f;
+    padding-left: 20px;
+}
+.quote-box span { display: block; margin-top: 15px; font-weight: bold; color: #f1c40f; }
+
+.login-form-area {
+    flex: 1.2 1 420px;
+    padding: 60px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+.form-tabs { border-bottom: 2px solid #f1f1f1; margin-bottom: 35px; display: flex; gap: 20px; }
+.tab-btn {
+    background: none; border: none; padding: 12px 5px;
+    cursor: pointer; color: #b2bec3; font-weight: 700; font-size: 1rem;
+    transition: 0.3s;
+}
+.tab-btn.active { color: #8e44ad; border-bottom: 3px solid #8e44ad; }
+.tab-btn:hover { color: #8e44ad; }
+
+.login-form-area h2 { font-size: 2.2rem; color: #2d3436; margin: 0; font-family: 'Georgia', serif; }
+.subtitle { color: #636e72; margin: 10px 0 35px; font-size: 1rem; }
+
+.input-group { margin-bottom: 25px; text-align: left; }
+.input-group label { display: block; font-size: 0.75rem; font-weight: 800; color: #2d3436; margin-bottom: 10px; letter-spacing: 1px; }
+.input-group input {
+    width: 100%; padding: 15px; border: 2px solid #f1f1f1;
+    border-radius: 15px; background: #fafafa; font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #8e44ad;
+    background: white;
+    box-shadow: 0 5px 15px rgba(142, 68, 173, 0.1);
+}
+
+.btn-primary {
+    width: 100%; padding: 18px; background: #2d3436;
+    color: white; border: none; border-radius: 15px;
+    font-weight: bold; font-size: 1.1rem; cursor: pointer; 
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    margin-top: 10px;
+}
+.btn-primary:hover { background: #000; transform: translateY(-3px); box-shadow: 0 15px 30px rgba(0,0,0,0.2); }
+
+@media (max-width: 850px) {
+    .login-card { border-radius: 25px; margin: 10px; }
+    .login-visual { padding: 30px; min-height: 250px; }
+    .login-form-area { padding: 40px 25px; }
+    .brand h1 { font-size: 2rem; }
+}
+
+
+@media (max-width: 768px) {
+    .grid-sugerencias {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card-sugerencia {
+        width: 90%; 
+        max-width: 300px;
+    }
+
+    .checkout-form input {
+        width: 100% !important; 
+        margin-bottom: 10px;
+    }
+
+    .input-grupo {
+        display: flex;
+        flex-direction: column; 
+    }
+
+    .tarjeta-maestra {
+        padding: 20px;
+        margin: 20px 10px;
+    }
+
+    .btn-agregar, .btn-comprar {
+        padding: 15px;
+        font-size: 1.1rem;
+    }
+}

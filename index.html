@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login-Tu librería Online</title>
+    <link rel="stylesheet" href="estilos-login.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+    <div class="login-container">
+    <div class="login-card">
+        <aside class="login-visual">
+            <div class="overlay-visual">
+                <div class="logo-top">📚✨</div>
+                <div class="brand">
+                    <h1>Página del Lector</h1>
+                    <p>Tu librería de confianza</p>
+                </div>
+                <div class="quote-box">
+                    <p>"Un lector vive mil vidas antes de morir. El que nunca lee, solo vive una."</p>
+                    <span>— George R.R. Martin</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="login-form-area">
+            <nav class="form-tabs">
+                <button class="tab-btn active" id="tab-login">Iniciar sesión</button>
+                <button class="tab-btn" id="tab-registro">Crear cuenta</button>
+            </nav>
+
+            <section id="contenedor-login" class="form-content">
+                <h2>Bienvenido de vuelta</h2>
+                <p class="subtitle">Accede a tu cuenta para continuar leyendo</p>
+                <form id="form-login">
+                    <div class="input-group">
+                        <label>CORREO ELECTRÓNICO</label>
+                        <input type="email" id="email-login" placeholder="tu@correo.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>CONTRASEÑA</label>
+                        <input type="password" id="pass-login" placeholder="••••••••" required>
+                    </div>
+                    <div class="form-actions">
+                        <a href="#" class="link-forgot">¿Olvidaste tu contraseña?</a>
+                        <button type="submit" class="btn-primary">Entrar</button>
+                    </div>
+                </form>
+            </section>
+
+            <section id="contenedor-registro" class="form-content" style="display: none;">
+                <h2>Crea tu cuenta</h2>
+                <p class="subtitle">Únete y descubre miles de libros</p>
+                <form id="form-registro">
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>NOMBRE</label>
+                            <input type="text" id="reg-nombre" placeholder="Ana" required>
+                        </div>
+                        <div class="input-group">
+                            <label>APELLIDO</label>
+                            <input type="text" id="reg-apellido" placeholder="García" required>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>CORREO ELECTRÓNICO</label>
+                        <input type="email" id="reg-email" placeholder="tu@correo.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>CONTRASEÑA</label>
+                        <input type="password" id="reg-pass" placeholder="Mínimo 8 caracteres" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Crear cuenta</button>
+                </form>
+            </section>
+        </main>
+    </div>
+</div> 
+
+<div id="toast-container" class="toast-container"></div>
+
+
+     <script src="script-login.js"></script>
+</body>
+</html>

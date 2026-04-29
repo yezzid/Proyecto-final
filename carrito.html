@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatos de Papel | Tu Librería Online</title>
+    <link rel="stylesheet" href="carrito.css"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+</head>
+<body>
+
+    <div class="wrapper">
+        <a href="proyecto.html" class="btn-regresar">← Volver a la tienda</a>
+
+        <header class="tarjeta-superior">
+            <h1> MI CARRITO DE COMPRAS</h1>
+        </header>
+
+        <main class="main-content">
+            <section class="seccion-libros">
+                <div id="items-carrito">
+                    <p class="vacio-texto">Tu carrito está vacío. ¡Busca una nueva aventura!</p>
+                </div>
+            </section>
+
+            <aside class="tarjeta-resumen">
+                <h2>Resumen de tu pedido</h2>
+                <div class="resumen-detalle">
+                    <div class="fila">
+                    <span>Subtotal</span>
+                    <span id="total-precio">$0.00</span>
+                </div>
+                <div class="fila">
+                    <span>Envío</span>
+                    <span class="gratis">¡Gratis!</span>
+                </div>
+                <hr>
+                <div class="fila total">
+                    <span>Total</span>
+                    <strong id="total-final">$0.00</strong>
+                </div>
+                <form id="form-pedido" class="checkout-form">
+                <h3>Información de Envío</h3>
+                <input type="text" id="nombre" placeholder="Nombres" required>
+                <input type="text" id="apellido" placeholder="Apellidos" required>
+                <input type="email" id="email" placeholder="Correo electrónico" required>
+                <input type="text" id="direccion" placeholder="Dirección de entrega" required>
+                <input type="text" id="codigo-postal" placeholder="Código Postal (opcional)">
+                <input type="text" id="departamento" placeholder="Departamento"required>
+                <input type="text" id="pais" placeholder="País" required>
+                <input type="text" id="informacion adicional" placeholder="Informacion adicional (opcional)">
+                <div class="input-grupo">
+                <input type="text" id="ciudad" placeholder="Ciudad" required style="width: 60%;"requerid>
+                <input type="text" id="tel" placeholder="Teléfono" required style="width: 35%;" requerid>
+                
+             </div> 
+             <div class="metodos-pago-container">
+    <h3>Métodos de pago</h3>
+    
+    <div class="lista-pagos">
+        <label class="fila-pago">
+            <input type="radio" name="pago" value="pse" checked>
+            <div class="pago-detalle">
+                <div class="radio-custom"></div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MtI1C1WEjw8cCljC0edfEJnROdeAKd9Vpw&s" alt="PSE" class="logo-pago">
+                <div class="texto-pago">
+                    <span class="nombre-metodo">PSE <span class="badge-recomendado">Recomendado</span></span>
+                </div>
+                <span class="accion-link">Seleccionar banco</span>
+            </div>
+        </label>
+
+        <label class="fila-pago">
+            <input type="radio" name="pago" value="google-pay">
+            <div class="pago-detalle">
+                <div class="radio-custom"></div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSem7hfbGDlVBnG7hRonN0tN840FbFhtDli5Q&s" alt="GPay" class="logo-pago">
+                <div class="texto-pago">
+                    <span class="nombre-metodo">Google Pay</span>
+                </div>
+            </div>
+        </label>
+
+        <label class="fila-pago">
+            <input type="radio" name="pago" value="nequi">
+            <div class="pago-detalle">
+                <div class="radio-custom"></div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2rGoS2900OmoHAlJqGsxlYp-wqW3aRpaUVQ&s" alt="Nequi" class="logo-pago">
+                <div class="texto-pago">
+                    <span class="nombre-metodo">Nequi <small>ⓘ</small></span>
+                </div>
+            </div>
+        </label>
+
+        <label class="fila-pago">
+            <input type="radio" name="pago" value="efecty">
+            <div class="pago-detalle">
+                <div class="radio-custom"></div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz7dXPtUHd8fLVCWnUBmAnbPl6MCIW9Nyk8Q&s" alt="Efecty" class="logo-pago">
+                <div class="texto-pago">
+                    <span class="nombre-metodo">Efecty <small>ⓘ</small></span>
+                    <p class="descripcion-pago">Paga en cualquier oficina de Efecty en un plazo de 24 horas.</p>
+                </div>
+            </div>
+        </label>
+    </div>
+</div>
+
+             
+                
+<button type="submit"class="btn-comprar">pagar🚀</button>
+            </aside>
+        </main>
+    </div> 
+
+<div id="modal-exito" class="modal-overlay">
+    <div class="modal-content">
+        <div class="icono-animado">🚀</div>
+        <h2 id="modal-titulo">¡Pedido en Marcha!</h2>
+        <p id="modal-mensaje"></p>
+        <button id="btn-entendido" class="btn-modal">Ver mi Resumen</button>
+    </div>
+</div>
+
+
+<section class="seccion-libros">
+    <div id="items-carrito">
+    </div>
+</section>
+
+<section class="seccion-sugerencias">
+    <div class="tarjeta-maestra">
+        <h2>Recomendaciones para ti</h2>
+        <div id="contenedor-sugerencias" class="grid-sugerencias">
+        </div>
+    </div>
+</section>
+>
+
+
+<div id="toast-container" style="position: fixed; top: 20px; right: 20px; z-index: 9999;"></div>
+<div id="pantalla-proceso" class="overlay-proceso">
+    <div class="card-proceso">
+        <div id="loader" class="spinner"></div>
+        <div id="check-anim" class="hidden-element">✔️</div>
+        <h2 id="texto-proceso">Procesando tu pedido...</h2>
+        <p id="subtexto-proceso">Estamos verificando tu información de pago.</p>
+    </div>
+</div>
+
+
+    <script src="carrito.js"></script>
+  
+</body>
+</html>
+
+
+
